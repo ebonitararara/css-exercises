@@ -1,0 +1,22 @@
+/* Add CSS Styling */
+
+.odd-numbered {
+    color: black;
+    background-color: lightpink;  
+    font-family: Verdana, DejaVu Sans, sans-serif;
+}
+
+.odd-numbered#cooler,#green{
+    font-size: 24px;
+}
+
+#blue {
+    color: blue;
+    font-size: 36px;
+}
+
+#green {
+    color: black;
+    background-color: rgb(115, 214, 115);
+    font-weight: bold;
+}
