@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* text */
+
+.para,
+.small-para,
+.text.child {
+  color: hsl(0, 0%, 0%);
+  font-weight: 800;
+}
+
+.para,
+div.text {
+  font-size: 22px;
+}
+
+.para.small-para,
+div.text.child {
+  font-size: 14px;
+}
+
+
+/* button */
+
+#confirm-button {
+  background-color:  green;
+  color: white;
+  font-weight: bold;
+} 
+
+#cancel-button {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+}
+
+.button {
+    font-size: 20px;
+}

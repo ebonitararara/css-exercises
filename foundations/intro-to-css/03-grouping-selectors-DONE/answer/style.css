@@ -1,0 +1,16 @@
+/* Add CSS Styling */
+
+.black {
+    background-color: black;
+    color: white;
+}
+
+.yellow {
+    background-color: yellow;
+    color: black;
+}
+
+.black,.yellow {
+    font-size: 28px;
+    font-family: Helvetica, sans-serif, 'Times New Roman';
+}
